@@ -1,0 +1,16 @@
+{
+  "client_id": "https://za1acedu.github.io/oauth/za1ac-desk-mcp.json",
+  "client_name": "ZA1AC DESK",
+  "client_uri": "https://za1acedu.github.io/",
+  "policy_uri": "https://za1acedu.github.io/privacy.html",
+  "redirect_uris": [
+    "http://127.0.0.1:47630/callback",
+    "http://127.0.0.1:47631/callback",
+    "http://127.0.0.1:47632/callback",
+    "http://127.0.0.1:47633/callback",
+    "http://127.0.0.1:47634/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
